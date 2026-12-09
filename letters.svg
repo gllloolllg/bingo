@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="B" viewBox="0 0 128 128">
+    <path transform="translate(24 17) rotate(-9)" fill-rule="evenodd" d="M6 5 C29 -1 63 -5 66 20 C69 34 63 45 54 50 C73 53 77 66 73 83 C68 104 42 111 5 105 L10 59 Z M29 23 L30 44 C45 43 50 37 48 28 C47 22 40 20 29 23 Z M29 64 L27 86 C44 89 53 82 53 74 C53 66 44 62 29 64 Z"/>
+  </symbol>
+  <symbol id="I" viewBox="0 0 128 128">
+    <path transform="translate(33 13) rotate(8)" d="M2 4 L47 0 L49 18 L36 23 L32 79 L45 78 L46 98 L0 104 L0 84 L11 81 L14 23 L2 24 Z"/>
+  </symbol>
+  <symbol id="N" viewBox="0 0 128 128">
+    <path transform="translate(19 11) rotate(-6)" d="M2 105 L7 6 L29 1 L58 57 L57 0 L81 2 L77 102 L55 106 L27 53 L25 104 Z"/>
+  </symbol>
+  <symbol id="G" viewBox="0 0 128 128">
+    <path transform="translate(27 9) rotate(7)" d="M81 23 L61 34 C56 19 38 18 29 34 C18 51 21 79 34 84 C45 89 56 84 60 72 L44 74 L42 56 L82 50 C87 83 72 105 47 110 C17 116 -1 95 0 63 C1 29 18 4 43 1 C61 -2 75 6 81 23 Z"/>
+  </symbol>
+  <symbol id="O" viewBox="0 0 128 128">
+    <path transform="translate(19 14) rotate(-7)" fill-rule="evenodd" d="M42 0 C66 -1 81 19 82 51 C83 85 66 110 41 112 C16 115 1 96 0 65 C-2 29 14 1 42 0 Z M43 24 C31 24 24 39 23 62 C23 80 28 89 38 88 C51 87 59 73 59 51 C59 33 54 24 43 24 Z"/>
+  </symbol>
+</svg>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf8ff">
+  <title>ビンゴ</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png?v=2">
+  <link rel="icon" href="icon-192.png?v=2">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="toolbar">
+      <button id="history" type="button" aria-label="履歴">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 1 2.6 6.4M3 12V6m0 6h6m3-5v5l3 2"/></svg>
+      </button>
+      <button id="reset" type="button" aria-label="リセット">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 1 0-.8 6M20 4v6h-6"/></svg>
+      </button>
+    </header>
+    <div id="board" class="board" aria-label="ビンゴ番号"></div>
+  </main>
+  <dialog id="history-dialog" aria-labelledby="history-title">
+    <div class="dialog-heading">
+      <h1 id="history-title">履歴</h1>
+      <form method="dialog"><button type="submit">閉じる</button></form>
+    </div>
+    <p id="empty">抽選済みの番号はありません。</p>
+    <ol id="draws" class="draws" role="list"></ol>
+  </dialog>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-number prompt">
+    <h1><span id="confirm-number" hidden></span><span id="prompt"></span></h1>
+    <form method="dialog" class="actions">
+      <button id="confirm" value="confirm"></button>
+      <button value="cancel" autofocus>キャンセル</button>
+    </form>
+  </dialog>
+</body>
+</html>
